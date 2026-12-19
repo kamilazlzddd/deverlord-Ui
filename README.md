@@ -7,6 +7,7 @@ C++ terminal UI prototype for system diagnostics, network helpers, and lab menu 
 ## Security & First Run Notice
 
 - **VirusTotal Check:** Scanned on VirusTotal (`0 / 69` detections at check time; SHA-256 hash is listed in the release notes).
+- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dc411188-9bb0-4da4-80c3-ca0c0433fdc4" />
 - **Windows SmartScreen:** Because this binary is unsigned, Windows may show *"Windows protected your PC"* (`Unknown publisher`).
 
 ### How to run safely

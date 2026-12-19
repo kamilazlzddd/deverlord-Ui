@@ -1,0 +1,14 @@
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\bin\Debug\net8.0\Projem.exe
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\bin\Debug\net8.0\Projem.deps.json
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\bin\Debug\net8.0\Projem.runtimeconfig.json
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\bin\Debug\net8.0\Projem.dll
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\bin\Debug\net8.0\Projem.pdb
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\obj\Debug\net8.0\Projem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\obj\Debug\net8.0\Projem.AssemblyInfoInputs.cache
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\obj\Debug\net8.0\Projem.AssemblyInfo.cs
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\obj\Debug\net8.0\Projem.csproj.CoreCompileInputs.cache
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\obj\Debug\net8.0\Projem.dll
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\obj\Debug\net8.0\refint\Projem.dll
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\obj\Debug\net8.0\Projem.pdb
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\obj\Debug\net8.0\Projem.genruntimeconfig.cache
+C:\Users\asus\Desktop\hile  2\GeminiHile\Projem\obj\Debug\net8.0\ref\Projem.dll
